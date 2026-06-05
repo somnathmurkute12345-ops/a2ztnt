@@ -1,0 +1,25 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js Runtime Cache and Build Outputs
+.next/
+out/
+build/
+
+# Dependency Directories (Never upload node_modules, it's way too heavy!)
+node_modules/
+
+# Local Environment Variables and Secret Credentials
+.env
+.env.local
+.env.production
+.env.development
+.env.*.local
+
+# Operating System Files
+.DS_Store
+Thumbs.db

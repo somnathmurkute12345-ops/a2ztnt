@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    @apply bg-white text-slate-900 antialiased selection:bg-orange-200 overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .animated-nav-gradient {
+    background: linear-gradient(270deg, #FF6B00, #FF4500, #FF8C00);
+    background-size: 600% 600%;
+  }
+
+  /* Ultra smooth 3D Interactive Hover effect for pricing layout cards */
+  .card-hover-perspective {
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+  
+  .card-hover-perspective:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  }
+
+  /* Custom Webkit scrollbar specifications */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}

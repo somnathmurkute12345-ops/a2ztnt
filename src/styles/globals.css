@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    @apply bg-white text-slate-900 antialiased selection:bg-orange-200 overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  /* High performance horizontal movement keyframe execution matrix rules */
+  .animated-nav-gradient {
+    background: linear-gradient(270deg, #FF6B00, #FF4500, #FF8C00, #FF4500);
+    background-size: 800% 800%;
+    animation: navGradientShift 14s ease infinite;
+  }
+
+  @keyframes navGradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .card-hover-perspective {
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+  
+  .card-hover-perspective:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  }
+}
